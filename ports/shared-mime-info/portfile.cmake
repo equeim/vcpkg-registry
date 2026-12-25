@@ -5,7 +5,7 @@ vcpkg_from_gitlab(
     GITLAB_URL "https://gitlab.freedesktop.org"
     REPO "xdg/shared-mime-info"
     REF "${VERSION}"
-    SHA512 203fe6625d3e6b5236a86788bddcf11147815b483c713b1b3efeea15d5d55a77ddb88074e46377c6dd1e7bb2d5c0c0f9b34adf6f057398ef872bad0d421360c2
+    SHA512 042b8e6e54d93b19e34624b30d2ba2808e068bf68d9138103f41f077e805e0de1cfb7a519b643adbe329818ee685506239e918bce169565a0809cf01ccc68ddf
 )
 
 set(VCPKG_BUILD_TYPE release)  # only data
